@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "434522622220",
+    "project_id": "pushnotification-567c0",
+    "storage_bucket": "pushnotification-567c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434522622220:android:9b89fa2f84687ff2a62129",
+        "android_client_info": {
+          "package_name": "com.todo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBurLBBIguA1UbUgmfmCb0tLlRkTTzx67U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
